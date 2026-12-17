@@ -1,6 +1,5 @@
 # YeşilEkran-ZM — Android APK (bilgisayar gerektirmez)
 
-
 Veri bağlantısı için #matriks-wrapper adlı github projesinden yararlanılmıştır, proje 
 tarafıma ait değildir. İncelemek için: https://github.com/abdilaka/matriks-wrapper
 
@@ -20,6 +19,8 @@ tarafıma ait değildir. İncelemek için: https://github.com/abdilaka/matriks-w
 > require permission from Borsa Istanbul and the data vendor. Use it
 > only with your own licensed account.
 
+
+<img width="2400" height="3240" alt="Android" src="https://github.com/user-attachments/assets/e921419c-e8ad-4403-93d4-7dd627981876" />
 
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve Matriks veri köprüsü.
 Matriks bağlantısı için kullanılan Python kodu (`pinechart_server.py`, `matriks_bridge.py`, `matriks_wrapper`)
