@@ -1,5 +1,7 @@
 # YeşilEkran-ZM — Android APK (bilgisayar gerektirmez)
 
+Veri kaynağı: Canlı veri bağlantısı için https://github.com/abdilaka/matriks-wrapper adresindeki açık kaynak proje kullanılmıştır. Proje bu uygulamanın yapımcısına ait değildir.
+
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve Matriks veri köprüsü.
 Matriks bağlantısı için kullanılan Python kodu (`pinechart_server.py`, `matriks_bridge.py`, `matriks_wrapper`)
 [Chaquopy](https://chaquo.com/chaquopy/) ile telefonda çalışır. Tek fark giriş ekranıdır: bilgisayardaki
